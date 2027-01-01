@@ -81,6 +81,8 @@ Le fichier CSV n'a pas été modifié. Toutes les opérations ont été faites d
 
 ## 5. Contenu du classeur Tableau
 
+Le classeur est disponible ici : [Projet.twbx](Projet.twbx). Il s'ouvre avec Tableau Desktop et contient les données.
+
 Toutes les conclusions ci-dessous portent sur les 299 patients de l'échantillon. Elles décrivent ces patients et ne se généralisent pas à d'autres populations. Le classeur contient trois feuilles de types différents. Le filtre Sex est affiché et s'applique aux trois. Le ratio Taux de mortalité sert dans les trois graphiques, et le calcul de table Taux global donne la ligne de référence des graphiques 1 et 2.
 
 ### Graphique 1 : courbe, âge et mortalité
